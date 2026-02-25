@@ -2,7 +2,7 @@
 --  LOADER.LUA — วางบน GitHub ได้ (ไม่มีโค้ดจริง)
 -- ============================================================
 
-local SERVER_URL = "https://your-server.onrender.com" -- ← เปลี่ยนตรงนี้
+local SERVER_URL = "https://my-key-server-ncpm.onrender.com" -- ← เปลี่ยนตรงนี้
 
 local HttpService = game:GetService("HttpService")
 local Players = game:GetService("Players")
